@@ -13,3 +13,8 @@ Disponível às Terças e Sextas Feiras entre 19h-23h para fazer programação e
 ### Wesley Pereira
 
 Disponível às Segundas, Terças e Quartas entre 18h-21h para fazer programação em pares.
+
+### Lucas Theodoro
+
+Disponível de segunda a quinta das 18h-21h para fazer programação em pares.
+
