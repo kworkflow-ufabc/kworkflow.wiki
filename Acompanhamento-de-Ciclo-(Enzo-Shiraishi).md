@@ -1,0 +1,3 @@
+## Ciclo 1
+
+Durante esse ciclo, estudei os conteúdos recomendados na [discussão](https://github.com/kworkflow/kworkflow/discussions/476) do repositório principal do kernel-workflow para me familiarizar com as tecnologias envolvidas (_shell scripting_, ssh, samba e QEMU), o processo de teste e _deploy_ do kernel Linux e a própria ferramenta. Na Segunda, Quarta e Quinta Feira todos nos reunimos pelo Discord e estudamos os materiais paralelamente para tirarmos dúvidas e na Sexta Feira desenvolvi sozinho.
