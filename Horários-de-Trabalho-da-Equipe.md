@@ -18,3 +18,6 @@ Disponível às Segundas, Terças e Quartas entre 18h-21h para fazer programaç�
 
 Disponível de segunda a quinta das 18h-21h para fazer programação em pares.
 
+### Caique de Camargo
+
+Disponível de segunda a sexta após as 18h para fazer programação em pares.
