@@ -1,6 +1,6 @@
 ### Ciclo 1 (09/10 - 16/10)
 
-Nesse primeiro ciclo tivemos alguns encontros em grupo e com o o cliente para a definição de tarefas e entendimento do problema a ser abordado. Fiz as introduções propostas pelo cliente para entender o fluxo de trabalho e a solução que a ferramenta deles propõe, nisso pude ter um primeiro contato com a compilação do kernel linux e de que forma o KW resolve as principais demandas do dia a dia de quem trabalha com isso.
+Nesse primeiro ciclo tivemos alguns encontros em grupo e com o o cliente para a definição de tarefas e entendimento do problema a ser abordado. Fiz as introduções propostas pelo cliente para entender o fluxo de trabalho e a solução que a ferramenta deles propõe, nisso pude ter um primeiro contato com a compilação do kernel linux e de que forma o `kw` resolve as principais demandas do dia a dia de quem trabalha com isso.
 
 Também pude fazer par com o Enzo Shiraishi e o Lucas Theodoro no [PR 487](https://github.com/kworkflow/kworkflow/pull/487).
 
@@ -17,4 +17,4 @@ Atingimos esse primeiro objetivo de entregar uma prova de conceito do statistics
 
 ## Ciclo 4 (14/11 - 29/11)
 
-Conseguimos ótimos avanços e começamos a ter mais fluência dentro do kw. Tivemos diversas conversas com o cliente que resultaram em uma série de mudanças, dessa forma preferimos focar mais um ciclo na resolução do `statistics` para uma entrega de maior qualidade do que começar a resolução de uma nova issue. Com isso entregamos o [PR 506](https://github.com/kworkflow/kworkflow/pull/506) para o que acreditamos ser a revisão final.
+Conseguimos ótimos avanços e começamos a ter mais fluência dentro do `kw`. Tivemos diversas conversas com o cliente que resultaram em uma série de mudanças, dessa forma preferimos focar mais um ciclo na resolução do `statistics` para uma entrega de maior qualidade do que começar a resolução de uma nova issue. Com isso entregamos o [PR 506](https://github.com/kworkflow/kworkflow/pull/506) para o que acreditamos ser a revisão final.
