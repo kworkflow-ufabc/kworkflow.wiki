@@ -12,3 +12,5 @@ Na primeira semana do segundo ciclo me reuni com o Enzo e o Lucas na terça (19/
 ## Ciclo 3 (24/10 - 06/11)
 
 Durante esse ciclo, resolvemos alguns débitos técnicos do ciclo passado e começamos a trabalhar nas Issues [479](https://github.com/kworkflow/kworkflow/issues/479) e [480](https://github.com/kworkflow/kworkflow/issues/480) que envolvem atualizar a feature `statistics`. O objetivo desse ciclo será inicialmente entregar uma prova de conceito da nova feature.
+
+Atingimos esse primeiro objetivo de entregar uma prove de conceito e tivemos diversas conversas com o cliente que resultaram em pequenas mudanças, fazendo com que o tempo do ciclo ficasse maior que o de costume.
