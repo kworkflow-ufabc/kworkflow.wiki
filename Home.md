@@ -8,10 +8,6 @@ Wiki com os trabalhos do grupo e os horários de encontro.
 
 [Lucas Theodoro](https://github.com/kworkflow-ufabc/kworkflow/wiki/Acompanhamento-de-ciclos-(Lucas-Theodoro))
 
-[Wesley Pereira](https://github.com/kworkflow-ufabc/kworkflow/wiki/Acompanhamento-de-Ciclos-(Wesley-Pereira))
-
-[Guilherme Costa](https://github.com/kworkflow-ufabc/kworkflow/wiki/Acompanhamento-de-Ciclos-(Guilherme-Costa))
-
 ### Horários de trabalho
 
 [Horários de trabalho da equipe](https://github.com/kworkflow-ufabc/kworkflow/wiki/Hor%C3%A1rios-de-Trabalho-da-Equipe)
