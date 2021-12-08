@@ -12,4 +12,4 @@
 > Neste ciclo o foco foi finalizar totalmente as Issues #479 e #480 resolvendo os pedidos de alteração. Fizemos uma primeira versão que não utilizava adequadamente parte do kw, assim foi preciso realizar mais alterações para atender as modificações. Essas adulterações foram feitas e estão sobre analise do cliente. Durante a revisão do cliente foi vista a necessidade de resolver um conflito entre features e abrimos a Issues #523.
 
 # Ciclo 5 (30/11 - 10/12)
-Nesse ciclo foi sugerido mais modificações das soluções das Issues #479 e #480 para a finalização total delas. Enquanto isso estamos trabalhando na solução da Issues #523. 
+> Nesse ciclo foi sugerido mais modificações das soluções das Issues #479 e #480 para a finalização total delas. Enquanto isso estamos trabalhando na solução da Issues #523. 
