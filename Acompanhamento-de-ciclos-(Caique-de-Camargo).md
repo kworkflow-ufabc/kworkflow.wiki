@@ -21,4 +21,4 @@ Conseguimos ótimos avanços e começamos a ter mais fluência dentro do `kw`. T
 
 ## Ciclo 5 (30/11 - 09/12)
 
-Durante esse ciclo atuamos nas melhorias propostas no Pull Request [#506](https://github.com/kworkflow/kworkflow/pull/506), e implementamos a Issue [#523](https://github.com/kworkflow/kworkflow/issues/523) no Pull Request [#525](https://github.com/kworkflow/kworkflow/pull/525).
+Durante esse ciclo atuamos nas melhorias propostas no Pull Request [506](https://github.com/kworkflow/kworkflow/pull/506), e implementamos a Issue [#523](https://github.com/kworkflow/kworkflow/issues/523) no Pull Request [525](https://github.com/kworkflow/kworkflow/pull/525).
