@@ -11,10 +11,10 @@ Na mesma semana os colaboradores do projeto aprovaram nosso protótipo, então c
 
 Durante esse ciclo, trabalhamos na Issue [#480](https://github.com/kworkflow/kworkflow/issues/480) com o objetivo de implementar apenas a mudança de funcionalidade na feature `statistics` para ser chamada a partir de `report` reutilizando o código já implementado no projeto e criamos o Pull Request [#506](https://github.com/kworkflow/kworkflow/pull/506). Porém concluímos com os contribuidores do projeto que era melhor antes de trazer essa mudança concluir a Issue [#479](https://github.com/kworkflow/kworkflow/issues/479), que propõe refatorar o funcionamento dessa feature visando padronizar a implementação de `statistics` para evitar retrabalho. Além disso, os colaboradores do projeto revisaram o último *Pull Request* aberto e propuseram algumas melhorias, que foram implementamos e assim o Pull Request foi aceito e fechado.
 
-## Ciclo 4 (14/11 - 04/12)
+## Ciclo 4 (14/11 - 29/11)
 
 Durante esse ciclo, refatoramos o funcionamento `statistics`, padronizando seu funcionamento como é feito nas demais features atualmente. Porém, para trabalhar na Issue [#480](https://github.com/kworkflow/kworkflow/issues/480) concluímos que seria necessário refatorar a feature `report` também, então criamos a Issue [#507](https://github.com/kworkflow/kworkflow/issues/507), refatoramos a feature `report` e atualizamos o Pull Request [#506](https://github.com/kworkflow/kworkflow/pull/506). Os colaboradores do projeto revisaramo o código e além das melhorias pontuais, sugeriram futuramente trazermos compatibilidade entre as opções `--statistics` e `--output`, que na nova implementação das features estavam incompatíveis. Para atuar futuramente nisso criamos a Issue [#523](https://github.com/kworkflow/kworkflow/issues/523).
 
-## Ciclo 5 (05/12 - 09/12)
+## Ciclo 5 (30/11 - 10/12)
 
 Durante esse ciclo atuamos nas melhorias propostas no Pull Request [#506](https://github.com/kworkflow/kworkflow/pull/506), e implementamos a Issue [#523](https://github.com/kworkflow/kworkflow/issues/523) no Pull Request [#525](https://github.com/kworkflow/kworkflow/pull/525).
