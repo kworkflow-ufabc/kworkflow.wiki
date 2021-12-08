@@ -9,4 +9,6 @@
 > Na semana inicial fiz provocações no modo de trabalho do time. Demos inicio no trabalho nas Issues #479 e #480 e resolvendo os pedidos de mudança da issue #458. Ao fim focamos em gerar um prova de conceito sobre a feature de estatísticas que conteve uma boa aceitação, mas com pedidos de mudanças.
 
 # Ciclo 4 (14/11 - 29/11)
-Neste ciclo o foco foi finalizar totalmente as Issues #479 e #480 resolvendo os pedidos de alteração. Fizemos uma primeira versão que não utilizava adequadamente parte do kw, assim foi preciso realizar mais alterações para atender as modificações. Essas adulterações foram feitas e estão sobre analise do cliente.
+> Neste ciclo o foco foi finalizar totalmente as Issues #479 e #480 resolvendo os pedidos de alteração. Fizemos uma primeira versão que não utilizava adequadamente parte do kw, assim foi preciso realizar mais alterações para atender as modificações. Essas adulterações foram feitas e estão sobre analise do cliente.
+
+# Ciclo 5 (30/11 - 10/12)
